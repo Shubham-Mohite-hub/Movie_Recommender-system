@@ -7,4 +7,5 @@ __pycache__/
 movies.pkl
 similarity_full.pkl
 shrink.py
-.dockerignore
+.dockerignoresimilarity_full.pkl
+shrink.py
