@@ -1,0 +1,10 @@
+.streamlit/secrets.toml
+.env
+venv/
+.venv/
+__pycache__/
+.idea/
+movies.pkl
+similarity_full.pkl
+shrink.py
+.dockerignore
