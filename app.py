@@ -55,7 +55,7 @@ def recommend(movie):
 movies_dict = pickle.load(open('movie_dict.pkl', 'rb'))
 movies = pd.DataFrame(movies_dict)
 
-similarity = pickle.load(open('similarity_full.pkl', 'rb'))
+similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 st.title('Movie Recommendation System')
 selected_movie_name = st.selectbox(
@@ -70,5 +70,5 @@ if st.button('Recommend'):
     cols = st.columns(5)
     for col, name, poster in zip(cols, names, posters):
         with col:
-            st.image(poster, use_container_width=True)
+            st.image(poster, width='stretch')
             st.caption(name)
